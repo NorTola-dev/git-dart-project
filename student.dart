@@ -1,3 +1,5 @@
+import 'dart:io';
+
 class Student {
   String? name;
   String? subject;
@@ -6,6 +8,19 @@ class Student {
   int? score;
 
   Student({this.name, this.subject, this.gender, this.age, this.score});
+
+  void input(){
+    stdout.write("Enter Name: ");
+    name = stdin.readLineSync()!;
+    stdout.write("Enter Subject: ");
+    subject = stdin.readLineSync()!;
+    stdout.write("Enter Gender: ");
+    gender = stdin.readLineSync()!;
+    stdout.write("Enter Age: ");
+    age = int.parse(stdin.readLineSync()!);
+    stdout.write("Enter Score: ");
+    score = int.parse(stdin.readLineSync()!);
+  }
 }
 
 
