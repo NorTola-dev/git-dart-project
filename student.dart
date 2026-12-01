@@ -21,6 +21,13 @@ class Student {
     stdout.write("Enter Score: ");
     score = int.parse(stdin.readLineSync()!);
   }
+  void output(){
+    print("Name: $name");
+    print("Subject: $subject");
+    print("Gender: $gender");
+    print("Age: $age");
+    print("Score: $score");
+  }
 }
 
 
