@@ -32,5 +32,7 @@ class Student {
 
 
 void main(){
-
+  Student stu = Student();
+  stu.input();
+  stu.output();
 }
